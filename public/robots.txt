@@ -1,0 +1,7 @@
+# ECHOES Robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://YOUR_DOMAIN.vercel.app/sitemap.xml
