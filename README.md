@@ -6,6 +6,8 @@
 
 [![License](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
 
+[Demo](https://github.com/user-attachments/assets/dca9c09e-d6b7-49f8-bde1-72b8514a56e0)
+
 </div>
 
 ## About
